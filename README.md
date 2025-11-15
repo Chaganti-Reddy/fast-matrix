@@ -371,7 +371,7 @@ If you use fast-matrix in your research, please cite:
 
 ```bibtex
 @software{fast_matrix,
-  author = {Your Name},
+  author = {Chaganti-Reddy},
   title = {fast-matrix: High-Performance Matrix Operations},
   year = {2025},
   url = {https://github.com/Chaganti-Reddy/fast-matrix}
