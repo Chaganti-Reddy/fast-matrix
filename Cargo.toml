@@ -1,0 +1,38 @@
+[package]
+name = "fast-matrix"
+version = "0.1.0"
+edition = "2021"
+authors = ["Chaganti Reddy <chagantivenkataramireddy4@gmail.com>"]
+description = "High-performance matrix operations library with Python bindings"
+license = "MIT"
+repository = "https://github.com/Chaganti-Reddy/fast-matrix"
+
+[lib]
+name = "fast_matrix"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+rayon = "1.8"
+num-traits = "0.2"
+thiserror = "1.0"
+rand = "0.8.0"
+
+[dependencies.pyo3]
+version = "0.20"
+features = ["extension-module"]
+
+[dependencies.numpy]
+version = "0.20"
+
+[dev-dependencies]
+criterion = "0.5"
+rand = "0.8.0"
+
+[[bench]]
+name = "matrix_bench"
+harness = false
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
